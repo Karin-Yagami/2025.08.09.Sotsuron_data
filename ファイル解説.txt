@@ -1,0 +1,38 @@
+【COPS_logフォルダ】
+・kaizen_log.ipynb
+ログ生成するpythonファイル
+
+・ED.ipynb
+多次元尺度法でグラフ化するために、距離行列を作成するファイル
+「MDS_」と書かれているファイルはこのpythonファイルで作成されている
+
+・log_with_taboo.csv
+仮想ログ生成（50人分）
+
+・log_with_taboo_with_all_ls.csv
+log_with_taboo.csvのファイルに、
+①LS_dist
+　→ 空欄（"0"）を除外して距離計算
+②ModLS_dist
+　→ LS_distにダミーカード数＋禁忌カードがあればペナルティ（taboo_penalty=10）を加算
+③LS_dist_blank
+　→ 空欄も含めて、正解と同じ長さで距離計算（例：答が短い時は"0"で埋める）
+④ModLS_dist_blank
+　→ LS_dist_blankに同様の補正（ダミー＋禁忌ペナルティ）を加算
+以上の4種のレーベンシュタイン距離を計算した結果を追加したファイル
+
+・log_with_taboo_with_all_ls_LS_dist.csv
+・log_with_taboo_with_all_ls_ModLS_dist.csv
+・log_with_taboo_with_all_ls_LS_dist_blank.csv
+・log_with_taboo_with_all_ls_ModLS_dist_blank.csv
+それぞれのレーベンシュタイン距離の傾き・切片・総操作回数、学習者の特性のみを抜き出したファイル
+
+・MDS_images
+それぞれの多次元尺度法の画像
+
+・user_graphs
+レーベンシュタイン距離の時系列変化を可視化したグラフが入っているフォルダ
+
+【別フォルダで重要なもの】
+・ログ分析
+神崎さんの実験、2016年の実験から得られたログデータを分析したもの（ログ生成でのペルソナ設定の数値の根拠はこの分析結果から）

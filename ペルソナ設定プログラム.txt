@@ -1,0 +1,54 @@
+
+# 6ペルソナ設定
+persona_types = {
+    # 適切な学習者
+    "quick_solver": {
+        "type": "appropriate", "subtype": "quick_solver",
+        "total_ops_mean": 8.28, "total_ops_sd": 4.10,
+        "time_mean": 137.79, "time_sd": 69.0,
+        "submit_mean": 1.49, "submit_sd": 1.19,
+        "exec_mean": 2.71, "exec_sd": 3.72,
+        "taboo_mean": 0.38, "taboo_sd": 0.91
+    },
+    "thinker": {
+        "type": "appropriate", "subtype": "thinker",
+        "total_ops_mean": 17.80, "total_ops_sd": 5.52,
+        "time_mean": 985.30, "time_sd": 247.1,
+        "submit_mean": 2.48, "submit_sd": 2.17,
+        "exec_mean": 4.38, "exec_sd": 3.29,
+        "taboo_mean": 0.25, "taboo_sd": 0.71
+    },
+    "wide_range": {
+        "type": "appropriate", "subtype": "wide_range",
+        "total_ops_mean": 14.00, "total_ops_sd": 6.28,
+        "time_mean": 686.83, "time_sd": 208.5,
+        "submit_mean": 3.36, "submit_sd": 3.60,
+        "exec_mean": 5.56, "exec_sd": 6.38,
+        "taboo_mean": 0.50, "taboo_sd": 1.03
+    },
+    # 不適切な学習者
+    "quick_giverupper": {
+        "type": "inappropriate", "subtype": "quick_giverupper",
+        "total_ops_mean": 42.53, "total_ops_sd": 12.28,
+        "time_mean": 1467.68, "time_sd": 1096.1,
+        "submit_mean": 5.50, "submit_sd": 2.71,
+        "exec_mean": 17.36, "exec_sd": 20.3,
+        "taboo_mean": 1.19, "taboo_sd": 1.42
+    },
+    "heavy_operator": {
+        "type": "inappropriate", "subtype": "heavy_operator",
+        "total_ops_mean": 72.17, "total_ops_sd": 20.19,
+        "time_mean": 858.33, "time_sd": 440.0,
+        "submit_mean": 17.81, "submit_sd": 9.93,
+        "exec_mean": 15.94, "exec_sd": 11.0,
+        "taboo_mean": 2.83, "taboo_sd": 0.98
+    },
+    "overlong_inefficient": {
+        "type": "inappropriate", "subtype": "overlong_inefficient",
+        "total_ops_mean": 96.5, "total_ops_sd": 10.0,
+        "time_mean": 3167.0, "time_sd": 755.9,
+        "submit_mean": 17.5, "submit_sd": 13.4,
+        "exec_mean": 57.5, "exec_sd": 36.0,
+        "taboo_mean": 10.5, "taboo_sd": 12.0
+    }
+}
